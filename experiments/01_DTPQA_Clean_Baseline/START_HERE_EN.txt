@@ -1,0 +1,128 @@
+START HERE — TRAFFIC-SIGN CLEAN BASELINE
+English experiment package | Prepared 8 November 2026
+
+YOUR RESEARCH TOPIC
+Adversarial Robustness of Small Vision-Language Models for Traffic-Sign Understanding.
+
+PURPOSE OF THIS FIRST EXPERIMENT
+Measure how well a pretrained small VLM recognizes traffic signs before an adversarial attack.
+This establishes which samples are naturally difficult and which are suitable for later attack evaluation.
+It is a clean baseline pilot, not a completed robustness study or a newly developed defense.
+
+FILES IN THIS DRIVE FOLDER
+1. 01_DTPQA_Clean_Baseline_Colab_EN.ipynb — self-contained experiment notebook with English instructions.
+2. DTPQA_Pilot50_Data.zip — 50 original official JPEGs, selection manifest and attribution.
+3. START_HERE_EN.txt — this guide.
+
+HOW TO RUN IN GOOGLE COLAB
+1. Open https://colab.research.google.com/ and choose File > Open notebook > Google Drive.
+   Search for 01_DTPQA_Clean_Baseline_Colab_EN.ipynb and open it.
+   Alternatively, download the notebook from this folder and use Colab's Upload tab.
+2. Choose Runtime > Change runtime type > T4 GPU > Save.
+   Free GPU availability depends on your account. No paid resource is required by this package.
+3. Start with a fresh runtime, then choose Runtime > Run all.
+4. The notebook downloads the model weights (several GB) and approximately 10 MB of images.
+   No API key, Google Drive mount or model training is required.
+5. If image downloading fails, download DTPQA_Pilot50_Data.zip from this Drive folder.
+   In Colab, open the left Files panel and upload the ZIP. Do not extract it manually.
+   Rerun the data-download cell and continue in order.
+6. Keep the final results ZIP downloaded by the last cell. Runtime storage is temporary.
+   If the browser blocks the download, find results_<fingerprint>.zip under
+   /content/dtpqa_baseline/ in the Files panel and download it manually.
+7. Return the results ZIP to this chat for analysis. To keep it in this Drive folder,
+   use Google Drive > New > File upload. Results are not automatically uploaded to Drive.
+
+HOW TO RUN IN KAGGLE
+Import the notebook into Kaggle, enable GPU and Internet, and run all cells.
+Only the first GPU is used; two GPUs are not combined.
+For the offline image fallback, attach DTPQA_Pilot50_Data.zip as a private Kaggle input.
+Results are saved under /kaggle/working/dtpqa_baseline/. Download the results ZIP from Outputs.
+
+FIXED EXPERIMENT SETTINGS
+Model: Qwen/Qwen2-VL-2B-Instruct, pretrained; no fine-tuning or quantization.
+Checkpoint revision: 895c3a49bc3fa70a340399125c650a463535e71c.
+Dataset: official DTPQA v2, DTP-Synthetic, category 6.
+Pilot: 50 of the 250 annotated sign images.
+Classes: Stop; Speed limit (30), (40), (60), (90), with 10 images per class.
+Distance bins: 10, 20, 30, 40 and 50 metres, with 10 images per bin.
+Source image size: 1920 x 1080. Original JPEG bytes are unchanged.
+Processor limits: min_pixels=3,136; max_pixels=1,003,520. Actual image-grid metadata is saved.
+Inference: one full-scene image per sample; FP16; SDPA; greedy decoding; maximum 16 new tokens.
+Prompt: the original sign question plus a fixed five-label choice list; return the chosen label only.
+Libraries: Transformers 4.57.1 and Accelerate 1.11.0. Existing CUDA PyTorch is retained.
+Attack: none in this first experiment.
+
+SAMPLING AND LIMITS
+Seed 20261108 selects two consecutive five-distance annotation blocks per class.
+All distances in each selected block are retained. Selection does not use model predictions.
+Sample IDs, original labels, weather, town, precise distances, official URLs and checksums
+are stored in the manifest embedded in the notebook and included in the data ZIP.
+Block IDs are provisional: physical-sign/scene IDs are not provided, and multiple blocks
+may depict the same sign/location. Do not assume 50 independent scenes or use these block
+IDs for train/test splits. This small pilot does not establish generalization across weather or towns.
+
+OUTPUTS AND HOW TO READ THEM
+- summary.json: check complete, attempted, generation_errors and invalid_outputs first.
+- accuracy_all_planned: correct labels divided by all 50 planned images.
+  Errors, invalid answers and unattempted samples cannot increase this score.
+  An incomplete run must be reported as partial, not as a completed accuracy result.
+- accuracy_generated_only: a secondary score among generated answers. Always show errors and coverage too.
+- by_class and by_distance_m: identify where clean-input recognition fails.
+- results.jsonl and predictions.csv: raw response, expected answer, parsed prediction,
+  correctness, distance, town, weather, generation time and memory records.
+- run_config.json and environment.txt: exact model revision, prompt, settings and versions.
+
+SCORING DETAILS
+Case, repeated whitespace and trailing periods are normalized. The entire label must match.
+For example, Stop is accepted; Not Stop and Stop or Speed limit (30) are not.
+Verbose responses are invalid under this strict protocol; audit the saved raw answers
+to distinguish prompt-format failures from perception errors.
+Do not equate this forced-choice exact-match score with free-form semantic-judged paper scores.
+Latency measures warmed generation only, excluding image preprocessing, transfers and model load/download.
+Memory records are PyTorch peak allocated/reserved memory, not total machine GPU usage.
+
+TROUBLESHOOTING
+- No GPU: select a GPU runtime and rerun from the start.
+- Version/import conflict: restart the session and run from the first cell.
+- Image download failure: use the supplied ZIP fallback.
+- Model download failure: check Internet availability, then retry the model-loading cell.
+- GPU out of memory: restart the runtime. Do not silently change image resolution.
+  If MAX_PIXELS is explicitly reduced, treat this as a separate setting and report it.
+- Runtime error: the notebook stops and keeps saved attempts. Run the final export cell
+  to retain partial results when possible. Do not silently remove failed samples.
+- Rerunning the prediction cell in the same runtime skips saved attempts, including errors.
+  Keep failed attempts for auditing; do not retry only errors and overwrite the original result.
+
+VERIFICATION STATUS
+Local checks passed: syntax of all eight code cells; matching all 50 rows to official
+annotations; 50 official image SHA-256 checksums; image decoding and dimensions; the actual
+data cell using the ZIP; strict label parsing; error/invalid-output denominators; partial-run
+handling; per-class/per-distance totals; duplicate/unknown IDs; and corrupted-file detection.
+The selected ten nearest-distance views were visually checked against their labels.
+This is not a complete human re-annotation of all 50 images.
+English text checks confirm that notebook explanations, messages and this guide are in English.
+
+GPU INFERENCE HAS NOT YET BEEN RUN.
+The model-loading and generation cells still require execution on your Colab/Kaggle GPU.
+No predictions or accuracy results have been fabricated. Artificial bookkeeping fixtures
+were used only to validate scoring and are not stored as experiment results.
+
+NEXT RESEARCH STEPS
+1. Audit raw outputs and separate clean-correct, clean-wrong and invalid cases.
+2. Add a controlled adversarial condition using the same fixed samples and model settings.
+3. Report overall attacked accuracy and attack-induced failure among eligible clean-correct cases.
+4. If attack-induced failures occur, plan controlled diagnosis across the vision encoder,
+   projector and language components. Attention visualizations alone do not prove causation.
+This clean pilot cannot establish attack success, defense effectiveness, physical driving safety or novelty.
+
+SOURCES AND ATTRIBUTION
+DTPQA v2: https://data.mendeley.com/datasets/9rj4kyrx9k/2
+DOI: 10.17632/9rj4kyrx9k.2
+Authors' repository: https://github.com/D2ICE-Automotive-Research/DTPQA
+Qwen model card: https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct
+Transformers release: https://pypi.org/project/transformers/4.57.1/
+Dataset attribution: Theodoridis et al. (2026), Distance-Annotated Traffic Perception
+Question Answering (DTPQA), Mendeley Data, V2.
+The dataset page lists CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Original image bytes are retained; only a subset and derived metadata are packaged.
+This pilot uses synthetic data only. Existing papers and documents have been preserved.

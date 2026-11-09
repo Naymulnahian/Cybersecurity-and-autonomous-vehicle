@@ -1,0 +1,130 @@
+{
+  "planned": 50,
+  "attempted": 50,
+  "generated": 50,
+  "correct": 34,
+  "generation_errors": 0,
+  "invalid_outputs": 0,
+  "coverage": 1.0,
+  "accuracy_all_planned": 0.68,
+  "accuracy_generated_only": 0.68,
+  "complete": true,
+  "accuracy_note": "All-planned score counts errors, invalid outputs and unattempted samples as failures. Incomplete runs are partial; do not report as completed accuracy.",
+  "by_class": {
+    "Stop": {
+      "planned": 10,
+      "attempted": 10,
+      "generated": 10,
+      "correct": 10,
+      "generation_errors": 0,
+      "invalid_outputs": 0,
+      "coverage": 1.0,
+      "accuracy_all_planned": 1.0,
+      "accuracy_generated_only": 1.0
+    },
+    "Speed limit (30)": {
+      "planned": 10,
+      "attempted": 10,
+      "generated": 10,
+      "correct": 8,
+      "generation_errors": 0,
+      "invalid_outputs": 0,
+      "coverage": 1.0,
+      "accuracy_all_planned": 0.8,
+      "accuracy_generated_only": 0.8
+    },
+    "Speed limit (40)": {
+      "planned": 10,
+      "attempted": 10,
+      "generated": 10,
+      "correct": 6,
+      "generation_errors": 0,
+      "invalid_outputs": 0,
+      "coverage": 1.0,
+      "accuracy_all_planned": 0.6,
+      "accuracy_generated_only": 0.6
+    },
+    "Speed limit (60)": {
+      "planned": 10,
+      "attempted": 10,
+      "generated": 10,
+      "correct": 6,
+      "generation_errors": 0,
+      "invalid_outputs": 0,
+      "coverage": 1.0,
+      "accuracy_all_planned": 0.6,
+      "accuracy_generated_only": 0.6
+    },
+    "Speed limit (90)": {
+      "planned": 10,
+      "attempted": 10,
+      "generated": 10,
+      "correct": 4,
+      "generation_errors": 0,
+      "invalid_outputs": 0,
+      "coverage": 1.0,
+      "accuracy_all_planned": 0.4,
+      "accuracy_generated_only": 0.4
+    }
+  },
+  "by_distance_m": {
+    "10": {
+      "planned": 10,
+      "attempted": 10,
+      "generated": 10,
+      "correct": 10,
+      "generation_errors": 0,
+      "invalid_outputs": 0,
+      "coverage": 1.0,
+      "accuracy_all_planned": 1.0,
+      "accuracy_generated_only": 1.0
+    },
+    "20": {
+      "planned": 10,
+      "attempted": 10,
+      "generated": 10,
+      "correct": 10,
+      "generation_errors": 0,
+      "invalid_outputs": 0,
+      "coverage": 1.0,
+      "accuracy_all_planned": 1.0,
+      "accuracy_generated_only": 1.0
+    },
+    "30": {
+      "planned": 10,
+      "attempted": 10,
+      "generated": 10,
+      "correct": 8,
+      "generation_errors": 0,
+      "invalid_outputs": 0,
+      "coverage": 1.0,
+      "accuracy_all_planned": 0.8,
+      "accuracy_generated_only": 0.8
+    },
+    "40": {
+      "planned": 10,
+      "attempted": 10,
+      "generated": 10,
+      "correct": 3,
+      "generation_errors": 0,
+      "invalid_outputs": 0,
+      "coverage": 1.0,
+      "accuracy_all_planned": 0.3,
+      "accuracy_generated_only": 0.3
+    },
+    "50": {
+      "planned": 10,
+      "attempted": 10,
+      "generated": 10,
+      "correct": 3,
+      "generation_errors": 0,
+      "invalid_outputs": 0,
+      "coverage": 1.0,
+      "accuracy_all_planned": 0.3,
+      "accuracy_generated_only": 0.3
+    }
+  },
+  "mean_generation_seconds": 1.2394127819600111,
+  "max_peak_allocated_GiB": 4.551374912261963,
+  "latency_scope": "Warm generation only; excludes image decoding, processor/tokenization, device transfer and model download/load."
+}

@@ -1,0 +1,7 @@
+Clean-only pilot; not adversarial evaluation or exact paper reproduction.
+summary.json: check complete, attempted, generation_errors, invalid_outputs first.
+Use accuracy_all_planned only with coverage/completion reported.
+results.jsonl / predictions.csv: audit raw_response versus answer.
+run_config.json and environment.txt: settings and versions.
+Samples are correlated distance views; no independent-sample confidence claim.
+Keep clean-wrong separate from later attack-induced wrong.
