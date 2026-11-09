@@ -1,0 +1,44 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+credentials.json
+client_secret*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+.codex/
+.agents/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Temporary/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.temp
+*.swp
+.idea/
+.vscode/
+
+# Model checkpoints and runtime download caches
+.cache/
+checkpoints/
+models/
+*.safetensors
+*.pt
+*.pth
+
+# Original papers, review documents, experiment data and results are tracked.
