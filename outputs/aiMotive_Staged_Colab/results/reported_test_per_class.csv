@@ -1,0 +1,5 @@
+Class,Test objects,AP50-95 (%),Source
+eu_stop,160,0.000000,User-provided earlier Colab evaluation
+eu_give_way,2675,14.116007,User-provided earlier Colab evaluation
+eu_pedestrian_crossing,2624,14.408854,User-provided earlier Colab evaluation
+eu_speed_limit_30,18,0.000000,User-provided earlier Colab evaluation

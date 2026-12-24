@@ -1,0 +1,13 @@
+Offline verification output. Local startup configuration paths omitted.
+
+PASS: four notebooks parse and contain no saved private outputs.
+PASS: explicit/native 80-class YOLOv8m keys, shapes and predictions match.
+Adapted upstream demo classes loaded; see the limitations above.
+PASS: fixed quantization retains 32 levels; original uint8 arithmetic reproduced black output.
+Demo clip: eu_clip | classes: ['eu_stop', 'eu_give_way', 'eu_pedestrian_crossing', 'eu_speed_limit_30'] | source split: test
+PASS: demo clip follows the selected profile instead of a fixed US recording.
+Staged 1/1 Drive shards.
+Staged 1/1 Drive shards.
+Staged 1/1 Drive shards.
+PASS: missing staged files are restored and changed manifests use separate directories.
+Offline verification complete. Full Drive/GPU training and label correctness are not certified by this test.

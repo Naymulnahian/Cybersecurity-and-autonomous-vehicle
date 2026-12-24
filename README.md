@@ -1,5 +1,11 @@
 # Cybersecurity and autonomous vehicle
 
+## Current traffic-sign experiment
+
+The current study concerns **adversarial robustness of traffic-sign recognition in driving video**. Start with the [four staged aiMotive Colab notebooks](outputs/aiMotive_Staged_Colab/README.md), which include an explicit YOLOv8m baseline, held-out detector evaluation, and a separate qualitative Dual-FoV defense demonstration. The [earlier reported evaluation](outputs/aiMotive_Staged_Colab/results/REPORTED_RESULTS.md) and architecture audit explain the current limitations. This is an aiMotive adaptation, not a complete reproduction of the Dual-FoV paper.
+
+## Earlier vision-language experiments
+
 Research workspace for **Adversarial Robustness of Small Vision-Language Models for Traffic-Sign Understanding**.
 
 This repository preserves the existing literature collection, review documents, experiment notebook, official dataset subset, and the first recorded clean-baseline results. The broader visual prompt-injection literature documents the project's earlier research direction.
