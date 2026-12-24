@@ -1,4 +1,4 @@
-# aiMotive traffic-sign baseline: four Colab notebooks
+# Dual-FoV Baseline Model: four Colab notebooks
 
 This is a single-frame YOLOv8m baseline adapted from the Dual-FoV research direction, plus a separate qualitative defense demonstration. It is not a reproduction of the complete paper or its reported benchmark scores.
 
@@ -6,10 +6,10 @@ This is a single-frame YOLOv8m baseline adapted from the Dual-FoV research direc
 
 | Part | Open in Colab | Purpose |
 |---|---|---|
-| 1 | [Prepare aiMotive](https://colab.research.google.com/github/Naymulnahian/Cybersecurity-and-autonomous-vehicle/blob/codex/initial-import/outputs/aiMotive_Staged_Colab/01_Prepare_aiMotive.ipynb) | Project labels, prepare images, inspect boxes, and freeze recording-level splits. CPU runtime is sufficient. |
-| 2 | [Train or resume YOLOv8m](https://colab.research.google.com/github/Naymulnahian/Cybersecurity-and-autonomous-vehicle/blob/codex/initial-import/outputs/aiMotive_Staged_Colab/02_Train_or_Resume_YOLOv8m.ipynb) | Verify the explicit detector graph, train on a CUDA GPU, and save resumable checkpoints to Drive. |
-| 3 | [Evaluate held-out signs](https://colab.research.google.com/github/Naymulnahian/Cybersecurity-and-autonomous-vehicle/blob/codex/initial-import/outputs/aiMotive_Staged_Colab/03_Evaluate_Held_Out_Signs.ipynb) | Evaluate the validation-selected detector on held-out images. A T4 GPU is required by the notebook. |
-| 4 | [Defense demonstration](https://colab.research.google.com/github/Naymulnahian/Cybersecurity-and-autonomous-vehicle/blob/codex/initial-import/outputs/aiMotive_Staged_Colab/04_Dual_FoV_Defense_Demo.ipynb) | Visualize adapted defense and temporal aggregation on synchronized camera pairs. This does not calculate defense mAP or attack success rate. |
+| 1 | [Prepare aiMotive](https://colab.research.google.com/github/Naymulnahian/Cybersecurity-and-autonomous-vehicle/blob/codex/initial-import/outputs/Dual_FoV_Baseline_Model/01_Prepare_aiMotive.ipynb) | Project labels, prepare images, inspect boxes, and freeze recording-level splits. CPU runtime is sufficient. |
+| 2 | [Train or resume YOLOv8m](https://colab.research.google.com/github/Naymulnahian/Cybersecurity-and-autonomous-vehicle/blob/codex/initial-import/outputs/Dual_FoV_Baseline_Model/02_Train_or_Resume_YOLOv8m.ipynb) | Verify the explicit detector graph, train on a CUDA GPU, and save resumable checkpoints to Drive. |
+| 3 | [Evaluate held-out signs](https://colab.research.google.com/github/Naymulnahian/Cybersecurity-and-autonomous-vehicle/blob/codex/initial-import/outputs/Dual_FoV_Baseline_Model/03_Evaluate_Held_Out_Signs.ipynb) | Evaluate the validation-selected detector on held-out images. A T4 GPU is required by the notebook. |
+| 4 | [Defense demonstration](https://colab.research.google.com/github/Naymulnahian/Cybersecurity-and-autonomous-vehicle/blob/codex/initial-import/outputs/Dual_FoV_Baseline_Model/04_Dual_FoV_Defense_Demo.ipynb) | Visualize adapted defense and temporal aggregation on synchronized camera pairs. This does not calculate defense mAP or attack success rate. |
 
 Use the same `RUNS_DIR` and `RUN_NAME` in every part. The audited notebooks default to a new run named `aimotive-eu-audited-sample`, so they do not overwrite the earlier experiment. Start with `SAMPLE_MODE = True`. For a full run, choose a new name, set `SAMPLE_MODE = False` in Part 1, and inspect the label previews and composition report before training.
 
