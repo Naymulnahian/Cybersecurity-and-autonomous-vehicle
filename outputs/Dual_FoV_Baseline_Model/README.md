@@ -48,7 +48,7 @@ The local `experiment` detector wrapper, defense stack, and temporal voting file
 
 ## Why the earlier mAP was low
 
-The [reported output](results/REPORTED_RESULTS.md) is from the earlier Colab run, before these corrections. It is not a new result produced by the audited notebooks.
+The [reported output](results/REPORTED_RESULTS.md) is from the earlier Colab run, before these corrections. The [original Colab graphs and CSV files](results/colab_original_run/README.md) are now included, with training-loss curves, precision–recall and F1 curves, and confusion matrices. They are not new results produced by the audited notebooks.
 
 The earlier preprocessing resized full road images to a maximum dimension of 640 pixels. Distant signs can consequently occupy only a few pixels. The old full-run path also retained recordings with no selected EU sign labels, creating a background-heavy training set. These are important data-quality and training-balance concerns, not proof that YOLOv8m's graph is incorrect.
 

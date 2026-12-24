@@ -1,0 +1,102 @@
+{
+  "source_run": "aimotive-eu-sample",
+  "note": "Original saved Colab outputs from the earlier run; not a rerun of the audited notebooks. Source links require Drive access. No signed download URLs are retained.",
+  "files": [
+    {
+      "name": "training_loss.png",
+      "drive_file_id": "19JPccyIRjWz97ZdPXlrDUnnrESLhsFTg",
+      "original_bytes": 61018,
+      "modified_time": "2026-12-22T16:04:44.685Z",
+      "source_url": "https://drive.google.com/file/d/19JPccyIRjWz97ZdPXlrDUnnrESLhsFTg/view?usp=drivesdk",
+      "sha256": "bc810088d6ec3f78eb5280ff9c23b182b260ca63225a186183360ca189e70b2f"
+    },
+    {
+      "name": "test_per_class.csv",
+      "drive_file_id": "1yBvPg8m0xKWpxdGdx2enWXoqVyB8xKqn",
+      "original_bytes": 153,
+      "modified_time": "2026-12-22T16:04:43.713Z",
+      "source_url": "https://drive.google.com/file/d/1yBvPg8m0xKWpxdGdx2enWXoqVyB8xKqn/view?usp=drivesdk",
+      "sha256": "343bb739c2f726705933ae5f553f76c628629e67862fccad83c2a60fb856512d"
+    },
+    {
+      "name": "test_metrics_percent.csv",
+      "drive_file_id": "1HWYHRsWHCzt26nlsXnBisldi15M8CBWE",
+      "original_bytes": 152,
+      "modified_time": "2026-12-22T16:04:43.677Z",
+      "source_url": "https://drive.google.com/file/d/1HWYHRsWHCzt26nlsXnBisldi15M8CBWE/view?usp=drivesdk",
+      "sha256": "0702af9620c6e83bb16de8d7d7397b413876f263fda2b1370e825a2d4150c8cc"
+    },
+    {
+      "name": "confusion_matrix.png",
+      "drive_file_id": "1o1YS1B0-QVf1PFxK41oxF8B78Q5Xk7jK",
+      "original_bytes": 173623,
+      "modified_time": "2026-12-22T16:04:43.252Z",
+      "source_url": "https://drive.google.com/file/d/1o1YS1B0-QVf1PFxK41oxF8B78Q5Xk7jK/view?usp=drivesdk",
+      "sha256": "c549937ed6210412800cc841428489e0cc1f71dbcbcbae24f61c68528c3dc1de"
+    },
+    {
+      "name": "confusion_matrix_normalized.png",
+      "drive_file_id": "1lq4juWzeqMTCE5vBl3Fi0rJqiDsj2Hw-",
+      "original_bytes": 175480,
+      "modified_time": "2026-12-22T16:04:42.722Z",
+      "source_url": "https://drive.google.com/file/d/1lq4juWzeqMTCE5vBl3Fi0rJqiDsj2Hw-/view?usp=drivesdk",
+      "sha256": "9adcf0ff00d08689e33f5fc2e926aa8fcbcd376707c5dde512dd11488998dc77"
+    },
+    {
+      "name": "BoxR_curve.png",
+      "drive_file_id": "1ODuviN7iRY-I3pOY1o32hlC-aHElgkwQ",
+      "original_bytes": 113850,
+      "modified_time": "2026-12-22T16:04:42.307Z",
+      "source_url": "https://drive.google.com/file/d/1ODuviN7iRY-I3pOY1o32hlC-aHElgkwQ/view?usp=drivesdk",
+      "sha256": "5d513218e48c2b79055ba9111ff0337bfe89edd0f0d50280eb3c2cd2bdcd5cef"
+    },
+    {
+      "name": "BoxP_curve.png",
+      "drive_file_id": "1faNUWIJQtasqCIiyj2QhOn1-SI47nNMq",
+      "original_bytes": 166979,
+      "modified_time": "2026-12-22T16:04:41.954Z",
+      "source_url": "https://drive.google.com/file/d/1faNUWIJQtasqCIiyj2QhOn1-SI47nNMq/view?usp=drivesdk",
+      "sha256": "da4a210f4ce5abe9f5468a385d0695d1e225ba1a2d6674308a8bf811d8512a64"
+    },
+    {
+      "name": "BoxF1_curve.png",
+      "drive_file_id": "19T4OGei-neb-ZUErMzZ41YCZI54YOxST",
+      "original_bytes": 115957,
+      "modified_time": "2026-12-22T16:04:41.652Z",
+      "source_url": "https://drive.google.com/file/d/19T4OGei-neb-ZUErMzZ41YCZI54YOxST/view?usp=drivesdk",
+      "sha256": "48647c05850422de08937aab58422971905b90e004a085aae4bde2a8e5791997"
+    },
+    {
+      "name": "BoxPR_curve.png",
+      "drive_file_id": "1B20-HPoeUd3hBWyQPk83AmQd180R4j99",
+      "original_bytes": 157916,
+      "modified_time": "2026-12-22T16:04:41.291Z",
+      "source_url": "https://drive.google.com/file/d/1B20-HPoeUd3hBWyQPk83AmQd180R4j99/view?usp=drivesdk",
+      "sha256": "1bbc8ae2d16688636d5fa46c3cc2ab00ae67c049b0e262752e25daa77df04cd5"
+    },
+    {
+      "name": "results.csv",
+      "drive_file_id": "1FFYftKSbQrQK3wdv0xHpCQx87P2I0K7b",
+      "original_bytes": 3697,
+      "modified_time": "2026-12-22T14:27:44.789Z",
+      "source_url": "https://drive.google.com/file/d/1FFYftKSbQrQK3wdv0xHpCQx87P2I0K7b/view?usp=drivesdk",
+      "sha256": "b8e9de947a90c36d19087253ec0a883393e5e794a9c0e8918839742cd7ad3319"
+    },
+    {
+      "name": "training_progress.json",
+      "drive_file_id": "18f5DAEKxbuSVWyWR07K6WGCNJ2XXtXp_",
+      "original_bytes": 363,
+      "modified_time": "2026-12-22T14:27:56.410Z",
+      "source_url": "https://drive.google.com/file/d/18f5DAEKxbuSVWyWR07K6WGCNJ2XXtXp_/view?usp=drivesdk",
+      "sha256": "6e6a268c876a2230c814796099134a599bd831d74bdae52ed9f21356360d83e3"
+    },
+    {
+      "name": "preprocessing_settings.json",
+      "drive_file_id": "1hueuGnOUPR5D5DSUxONLtmCntAFu2fUR",
+      "original_bytes": 275,
+      "modified_time": "2026-12-15T20:37:18.391Z",
+      "source_url": "https://drive.google.com/file/d/1hueuGnOUPR5D5DSUxONLtmCntAFu2fUR/view?usp=drivesdk",
+      "sha256": "6f6720cbab1c4f04f425bef15b07bd55d9083cfc81b0d07b982a333a77bb8f84"
+    }
+  ]
+}

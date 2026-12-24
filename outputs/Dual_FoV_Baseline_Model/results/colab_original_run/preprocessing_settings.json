@@ -1,0 +1,16 @@
+{
+  "sample": false,
+  "profile": "EU",
+  "names": [
+    "eu_stop",
+    "eu_give_way",
+    "eu_pedestrian_crossing",
+    "eu_speed_limit_30"
+  ],
+  "size": 640,
+  "seed": 42,
+  "sample_per_split": 32,
+  "labels_per_shard": 250,
+  "raw_bytes": 114847550315,
+  "export": true
+}

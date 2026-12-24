@@ -1,0 +1,5 @@
+Class,Test boxes,AP50-95 (%)
+eu_stop,160,0.0
+eu_give_way,2675,14.116006678020486
+eu_pedestrian_crossing,2624,14.408854261247173
+eu_speed_limit_30,18,0.0

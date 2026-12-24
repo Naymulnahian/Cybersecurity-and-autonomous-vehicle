@@ -1,0 +1,11 @@
+{
+  "settings": {
+    "total_epochs": 30,
+    "batch": 4,
+    "dataset_sha256": "1e622ab432ff7b4e53af7d6182fcefc6b92205b3b9304b954266d6043bb934f6"
+  },
+  "completed_epochs": 30,
+  "last_checkpoint": "training_checkpoints/epoch_030/last.pt",
+  "best_checkpoint": "training_checkpoints/epoch_013/last.pt",
+  "history": "training_checkpoints/epoch_030/results.csv"
+}

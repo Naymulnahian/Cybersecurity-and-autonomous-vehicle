@@ -2,7 +2,7 @@
 
 ## Current traffic-sign experiment
 
-The current study concerns **adversarial robustness of traffic-sign recognition in driving video**. Start with the [Dual-FoV baseline model notebooks](outputs/Dual_FoV_Baseline_Model/README.md), which include an explicit YOLOv8m baseline, held-out detector evaluation, and a separate qualitative Dual-FoV defense demonstration. The [earlier reported evaluation](outputs/Dual_FoV_Baseline_Model/results/REPORTED_RESULTS.md) and architecture audit explain the current limitations. This is an aiMotive adaptation, not a complete reproduction of the Dual-FoV paper.
+The current study concerns **adversarial robustness of traffic-sign recognition in driving video**. Start with the [Dual-FoV baseline model notebooks](outputs/Dual_FoV_Baseline_Model/README.md), which include an explicit YOLOv8m baseline, held-out detector evaluation, and a separate qualitative Dual-FoV defense demonstration. View the [original Colab result graphs and CSVs](outputs/Dual_FoV_Baseline_Model/results/colab_original_run/README.md) and the [earlier reported evaluation](outputs/Dual_FoV_Baseline_Model/results/REPORTED_RESULTS.md). The architecture audit explains the current limitations. This is an aiMotive adaptation, not a complete reproduction of the Dual-FoV paper.
 
 ## Earlier vision-language experiments
 
